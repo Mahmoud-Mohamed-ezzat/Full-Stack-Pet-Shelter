@@ -1,0 +1,11 @@
+admin dashboard:
+view users only
+staff(add account, update informations,delete,view all)
+pets categories(crud)
+pets management(crud)
+view adaption requests(id:user,animal,staff)
+////////////////////////////////////////////////////////////////////////
+
+staff dashboard:
+pets(crud) --> update it'statue(avalaible or not)
+view adaption requests(accept,reject), if accept then set time for interview
